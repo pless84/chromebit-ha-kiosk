@@ -140,7 +140,9 @@ normal login page. If your HA sits behind a reverse proxy, read HA's
 ### 7. Dashboard (optional)
 
 `examples/wall-dashboard.json` is a sections dashboard laid out for a 1920×1080 landscape screen: a clock,
-weather, lights with brightness sliders, scene buttons, music, a calendar, a shopping list and laundry status.
+weather, lights with brightness sliders, scene buttons, music, a calendar, a shopping list, laundry status,
+and a random photo from Immich in the bottom-right corner (an `image` entity from an Immich integration;
+tap the photo for the next one, or delete the card if you don't use Immich).
 In HA, create a dashboard (Settings → Dashboards → Add), open it, choose Edit → ⋮ → Raw configuration editor,
 paste the file, and replace the entity IDs with yours. Point `KIOSK_URL` at it, e.g.
 `http://homeassistant.local:8123/dashboard-wall/home`.
